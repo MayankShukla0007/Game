@@ -1,6 +1,5 @@
 # Game
 # Game (stone/paper/scissors)
-
 <!DOCTYPE html>
 <html>
 <head>
