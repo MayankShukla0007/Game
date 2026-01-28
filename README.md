@@ -3,7 +3,8 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Rock Paper Scissors</title>
+  <title>Rock Paper Scissors
+  </title>
 </head>
 <body>
 
